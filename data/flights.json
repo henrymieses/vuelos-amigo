@@ -1,7 +1,7 @@
 [
   {
     "flightNumber": "AA2635",
-    "status": "EnRoute",
+    "status": "Arrived",
     "scheduledTime": "2026-12-19 12:15-06:00",
     "estimatedTime": "2026-12-19 12:41-06:00",
     "departureAirport": {
@@ -16,13 +16,9 @@
       "lat": 34.056,
       "lon": -117.601
     },
-    "position": {
-      "lat": 33.30417,
-      "lon": -99.01243,
-      "source": "live"
-    },
+    "position": null,
     "notified": false,
-    "updatedAt": "2026-12-19T19:01:01.507Z"
+    "updatedAt": "2026-12-19T22:51:05.932Z"
   },
   {
     "flightNumber": "AA1227",
@@ -43,7 +39,7 @@
     },
     "position": null,
     "notified": false,
-    "updatedAt": "2026-12-19T19:01:03.452Z"
+    "updatedAt": "2026-12-19T22:51:07.780Z"
   },
   {
     "flightNumber": "DL4443",
