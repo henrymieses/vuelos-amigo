@@ -18,11 +18,11 @@
     },
     "position": null,
     "notified": false,
-    "updatedAt": "2026-12-20T01:43:50.379Z"
+    "updatedAt": "2026-12-20T07:44:38.415Z"
   },
   {
     "flightNumber": "AA1227",
-    "status": "Expected",
+    "status": "Unknown",
     "scheduledTime": "2026-12-20 06:00-05:00",
     "estimatedTime": "-",
     "departureAirport": {
@@ -39,7 +39,7 @@
     },
     "position": null,
     "notified": false,
-    "updatedAt": "2026-12-20T01:43:52.273Z"
+    "updatedAt": "2026-12-20T07:44:40.167Z"
   },
   {
     "flightNumber": "DL4443",
