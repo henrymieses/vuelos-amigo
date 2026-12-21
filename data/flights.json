@@ -1,9 +1,9 @@
 [
   {
     "flightNumber": "AA2635",
-    "status": "Arrived",
-    "scheduledTime": "2026-12-20 12:15-06:00",
-    "estimatedTime": "2026-12-20 12:33-06:00",
+    "status": "Expected",
+    "scheduledTime": "2026-12-21 12:15-06:00",
+    "estimatedTime": "-",
     "departureAirport": {
       "iata": "DFW",
       "name": "Dallas-Fort Worth",
@@ -18,13 +18,13 @@
     },
     "position": null,
     "notified": false,
-    "updatedAt": "2026-12-20T23:10:38.319Z"
+    "updatedAt": "2026-12-21T04:42:01.944Z"
   },
   {
     "flightNumber": "AA1227",
-    "status": "Arrived",
-    "scheduledTime": "2026-12-20 06:00-05:00",
-    "estimatedTime": "2026-12-20 06:08-05:00",
+    "status": "Expected",
+    "scheduledTime": "2026-12-21 06:17-05:00",
+    "estimatedTime": "-",
     "departureAirport": {
       "iata": "DTW",
       "name": "Detroit Metropolitan Wayne County",
@@ -39,7 +39,7 @@
     },
     "position": null,
     "notified": false,
-    "updatedAt": "2026-12-20T23:10:42.589Z"
+    "updatedAt": "2026-12-21T04:42:03.747Z"
   },
   {
     "flightNumber": "DL4443",
