@@ -18,13 +18,13 @@
     },
     "position": null,
     "notified": false,
-    "updatedAt": "2026-12-29T02:50:36.804Z"
+    "updatedAt": "2026-12-29T10:36:05.531Z"
   },
   {
     "flightNumber": "AA1227",
     "status": "Expected",
     "scheduledTime": "2026-12-29 06:17-05:00",
-    "estimatedTime": "-",
+    "estimatedTime": "2026-12-29 06:17-05:00",
     "departureAirport": {
       "iata": "DTW",
       "name": "Detroit Metropolitan Wayne County",
@@ -39,7 +39,7 @@
     },
     "position": null,
     "notified": false,
-    "updatedAt": "2026-12-29T02:50:38.500Z"
+    "updatedAt": "2026-12-29T10:36:07.398Z"
   },
   {
     "flightNumber": "DL4443",
