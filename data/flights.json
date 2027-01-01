@@ -1,9 +1,9 @@
 [
   {
     "flightNumber": "AA2635",
-    "status": "Expected",
+    "status": "Arrived",
     "scheduledTime": "2027-01-01 12:15-06:00",
-    "estimatedTime": "2027-01-01 12:15-06:00",
+    "estimatedTime": "2027-01-01 12:21-06:00",
     "departureAirport": {
       "iata": "DFW",
       "name": "Dallas-Fort Worth",
@@ -18,7 +18,7 @@
     },
     "position": null,
     "notified": false,
-    "updatedAt": "2027-01-01T17:10:49.252Z"
+    "updatedAt": "2027-01-01T23:22:51.641Z"
   },
   {
     "flightNumber": "AA1227",
@@ -39,7 +39,7 @@
     },
     "position": null,
     "notified": false,
-    "updatedAt": "2027-01-01T17:10:51.040Z"
+    "updatedAt": "2027-01-01T23:22:53.328Z"
   },
   {
     "flightNumber": "DL4443",
